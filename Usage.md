@@ -4,11 +4,15 @@ Each component of Context Quickie can be enabled/disabled in the workspace setti
 
 ## Beyond Compare
 The Beyond Compare component allows you to run Beyond Compare within the Project Explorer depending on the selected items:
-* Supported items are Files, Folders and Projects in Eclipse
+* Supported items are files, folders and projects in Eclipse
 * If one item is selected you can select it as the left side for comparision or compare it to an already selected left side
 * If two items are selected, you can compare it which each other if the selected items are compatible
  * You can compare folders or projects with folders or projects
  * You can compare files which each other
+* The left side for comparison is loaded/stored from/to the registry of the current user. You can switch between your Eclipse Workspace and any other file browser (e.g. Explorer) without loosing the left side information.
 
 ## Tortoise SVN
+The Tortoise SVN component adds the Tortoise SVN entries to the Eclipse context menu of files, folders and projects. Currently there is no check if the currently selected item is included in a SVN working copy. If you run a Tortoise SVN command with an unversioned item, Tortoise SVN will display an error message.
+
 ## Tortoise Git
+The Tortoise Git works in the same way as the Tortoise SVN component.
