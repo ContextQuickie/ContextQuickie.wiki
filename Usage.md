@@ -1,6 +1,6 @@
 # Usage
 ## General
-Each component of Context Quickie can be enabled/disabled in the workspace settings via the Menu Window -> Preferences -> Context Quickie
+Each component of Context Quickie can be enabled/disabled in the workspace settings via the Menu Window -> Preferences -> Context Quickie. All components are disabled by default and must be enabled on demand.
 
 ## Beyond Compare
 The Beyond Compare component allows you to run Beyond Compare within the Project Explorer depending on the selected items:
