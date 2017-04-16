@@ -12,7 +12,9 @@ The Beyond Compare component allows you to run Beyond Compare within the Project
 * The left side for comparison is loaded/stored from/to the registry of the current user. You can switch between your Eclipse Workspace and any other file browser (e.g. Explorer) without loosing the left side information.
 
 ## Tortoise SVN
-The Tortoise SVN component adds the Tortoise SVN entries to the Eclipse context menu of files, folders and projects. Currently there is no check if the currently selected item is included in a SVN working copy. If you run a Tortoise SVN command with an unversioned item, Tortoise SVN will display an error message.
+The Tortoise SVN component adds the Tortoise SVN entries to the Eclipse context menu of files, folders and projects. The behavior can be controlled via settings:
+* You can enable a check to ensure that the currently selected item is included in a SVN working copy. If you run a Tortoise SVN command with an item which is not within a working copy, Tortoise SVN will display an error message.
+* You can enable including linked resources when calling Tortoise SVN. By default, linked resources are not included.
 
 ## Tortoise Git
 The Tortoise Git works in the same way as the Tortoise SVN component.
