@@ -1,7 +1,7 @@
 # Tortoise SVN
 | Command | Working | Notes |
 |---------|---------|-------|
-|![](./../../blob/master/Source/icons/Tortoise/menuadd.png) Add      | Yes    |       |
+|![](./../blob/master/Source/icons/Tortoise/menuadd.png) Add      | Yes    |       |
 | Apply Patch   | Yes    |       |
 | Blame   | Yes    |       |
 | Check for modifications   | Yes    |       |
