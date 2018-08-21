@@ -11,7 +11,7 @@ Drag to your running Eclipse workspace to install ContextQuickie
 
 ![Add Repository](https://raw.githubusercontent.com/ContextQuickie/ContextQuickie/master/Images/Installation/AddRepository.png)
  * Name (e.g.): Context Quickie
- * Location: http://contextquickie.github.io/ContextQuickie/
+ * Location: http://contextquickie.github.io/ContextQuickie/Releases/
 
 * Select the Software to install
 
