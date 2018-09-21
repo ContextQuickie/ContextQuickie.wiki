@@ -21,3 +21,6 @@ The Tortoise SVN component adds the Tortoise SVN entries to the Eclipse context 
 ![Settings: Include linked files and folders](https://raw.githubusercontent.com/ContextQuickie/ContextQuickie/master/Images/Usage/IncludeLinkedFilesAndFolders.png)
 ## Tortoise Git
 The Tortoise Git works in the same way as the Tortoise SVN component.
+
+## Localization support
+Localization is currently supported for Tortoise Git with installed language packs. ContextQuickie reads the current language information from the registry and searches for the corresponding dll in the Tortoise Git "Languages" directory. If the required dll exists, ContextQuickie will extract the localized strings from it and display them in the menu.
