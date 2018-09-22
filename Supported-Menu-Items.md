@@ -40,3 +40,4 @@
 | Switch   | Yes    |       |
 | Update   | Yes    |       |
 | Update to revision   | Yes    |       |
+| Upgrade working copy   | No | This entry is only shown if Tortoise SVN is used with an older working copy version. Currently ContextQuickie isn't able to get information about the working copy version. |
