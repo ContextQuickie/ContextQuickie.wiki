@@ -31,6 +31,7 @@ To use the Team Provider in a eclipse project, the project has to be part of a w
 ![Usage: Share project](https://raw.githubusercontent.com/ContextQuickie/ContextQuickie/master/Images/Usage/ShareProject.png)
 
 If a working copy has been found for the project, the "Finish" button is enabed and sharing can be completed:
+
 ![Settings: Finish sharing of the project](https://raw.githubusercontent.com/ContextQuickie/ContextQuickie/master/Images/Usage/ShareProject2.png)
 
 ## Tortoise Git
